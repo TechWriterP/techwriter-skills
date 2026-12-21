@@ -6,7 +6,7 @@ Free Claude skills for technical writers. Each skill is a separate plugin, so yo
 |---|---|
 | `ms-style-reviewer` | Reviews and rewrites a draft against Microsoft Writing Style Guide principles. |
 
-> **Early release:** `ms-style-reviewer` is at version 0.2.0. Not every checklist item has been checked against the published guide, so some rules might be wrong. A full review of a Word file hasn't been tested. To report a problem, [open an issue](https://github.com/TechWriterP/techwriter-skills/issues).
+> **Early release:** `ms-style-reviewer` is at version 0.2.1. Not every checklist item has been checked against the published guide, so some rules might be wrong. Reviews have been tested on short sample drafts, and not on long Word files. To report a problem, [open an issue](https://github.com/TechWriterP/techwriter-skills/issues).
 
 ## Install a skill in Claude Code
 

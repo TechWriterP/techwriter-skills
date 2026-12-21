@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- A page with a proofreader's insertion mark. Source for plugins/ms-style-reviewer/.claude-plugin/icon.png. -->
+  <rect width="1024" height="1024" fill="#17324D"/>
+  <rect x="222" y="152" width="580" height="720" rx="44" fill="#FBF8F1"/>
+  <g fill="none" stroke-linecap="round" stroke-width="52">
+    <path d="M320 276H560" stroke="#17324D"/>
+    <path d="M320 420H400M624 420H704" stroke="#A9B6C2"/>
+    <path d="M320 748H580" stroke="#A9B6C2"/>
+  </g>
+  <path d="M388 622L512 432L636 622" fill="none" stroke="#E4572E" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
