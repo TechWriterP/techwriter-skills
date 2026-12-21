@@ -1,0 +1,13 @@
+{
+  "name": "techwriter-skills",
+  "description": "Documentation skills for technical writers.",
+  "owner": { "name": "TechWriterP", "url": "https://github.com/TechWriterP" },
+  "plugins": [
+    {
+      "name": "ms-style-reviewer",
+      "source": "./plugins/ms-style-reviewer",
+      "description": "Review and rewrite draft documentation against Microsoft Writing Style Guide principles.",
+      "category": "writing"
+    }
+  ]
+}
