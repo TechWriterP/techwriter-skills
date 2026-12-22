@@ -3055,6 +3055,19 @@
     "accept": "will time out"
    }
   },
+  "MSWSG-WORD-0164": {
+   "id": "MSWSG-WORD-0164",
+   "title": "touchscreen",
+   "guidance": "Write “touchscreen” as one word.",
+   "exception": "Keep official names, literal labels, and quotations unchanged.",
+   "severity": "Minor",
+   "authority": "Microsoft",
+   "reference": "https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/term-collections/computer-device-terms",
+   "tests": {
+    "flag": "touch screen",
+    "accept": "touchscreen"
+   }
+  },
   "ORG-001": {
    "id": "ORG-001",
    "title": "Click a control",
@@ -3080,12 +3093,12 @@
   },
   "ORG-003": {
    "id": "ORG-003",
-   "title": "Touch screens and gestures",
-   "guidance": "Use \"select\" when an instruction is only for a touch screen. Keep explicit gestures, right-click, and keyboard actions.",
+   "title": "Touchscreens and gestures",
+   "guidance": "Use \"select\" when an instruction is only for a touchscreen. Keep explicit gestures, right-click, and keyboard actions.",
    "reference": "https://learn.microsoft.com/en-us/style-guide/procedures-instructions/describing-alternative-input-methods",
    "tests": {
-    "flag": "On a touch screen, click Save.",
-    "accept": "On a touch screen, select Save."
+    "flag": "On a touchscreen, click Save.",
+    "accept": "On a touchscreen, select Save."
    },
    "authority": "House convention"
   },

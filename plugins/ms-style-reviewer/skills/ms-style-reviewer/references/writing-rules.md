@@ -10,7 +10,7 @@ These conventions aren't Microsoft guidance. They don't apply when the writer as
 
 - ORG-001 **Click a control.** Use "click" for an ordinary button, link, tab, or command, including when the content covers both mouse and touch input or does not state a device. Never use "click on". *Exception:* Do not change marking text, files, or cells for a later action into a single click. Preserve explicit gestures. Preserve explicit checkbox states. Use select to check and clear to uncheck. Verify unknown states.
 - ORG-002 **Choose one option.** When picking one alternative, choose takes precedence over click.
-- ORG-003 **Touch screens and gestures.** Use "select" when an instruction is only for a touch screen. Keep explicit gestures, right-click, and keyboard actions.
+- ORG-003 **Touchscreens and gestures.** Use "select" when an instruction is only for a touchscreen. Keep explicit gestures, right-click, and keyboard actions.
 - ORG-004 **Protect labels and meaning.** Keep UI labels verbatim. Flag ambiguous or multiple selections for review.
 - ORG-005 **List and table introductions.** Explain what the items represent and how they help the reader act, decide, or understand. Check the heading and nearby context first. *Exception:* Accept a self-explanatory heading or title. Do not invent a reader benefit.
 - ORG-006 **Vague or redundant introductions.** Replace generic lead-ins with useful context or remove a sentence that repeats the heading. *Exception:* Keep new information such as a prerequisite or a decision criterion. If ORG-005 covers the same issue, report it once.

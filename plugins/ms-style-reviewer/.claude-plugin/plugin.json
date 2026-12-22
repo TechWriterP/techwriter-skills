@@ -1,6 +1,6 @@
 {
   "name": "ms-style-reviewer",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Review and rewrite draft documentation against Microsoft Writing Style Guide principles. Independent project, not affiliated with Microsoft.",
   "author": { "name": "TechWriterP", "url": "https://github.com/TechWriterP" },
   "license": "MIT",

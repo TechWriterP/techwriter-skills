@@ -7,7 +7,7 @@ const HELP=`Look up rules by ID or by words.
   node rules.js --search="table header"    Find rules that contain every word.`;
 function print(r){
  if(r.kind==='checklist'){
-  console.log(r.id+(r.requested?' (replaces '+r.requested+')':'')+' | '+r.category+' > '+r.topic+' | '+r.rule);
+  console.log(r.id+(r.requested?' (replaces '+r.requested+')':'')+' | '+r.category+' > '+r.topic+' | '+(r.source==='general'?'General guidance, not in the Microsoft guide | ':'')+r.rule);
   if(r.microsoftOnly)console.log('  Microsoft only: '+r.microsoftOnly);
   if(r.do)console.log('  Do: '+r.do);if(r.dont)console.log("  Don't: "+r.dont);
  }else{

@@ -21,8 +21,8 @@ The house convention that matters most is the verb for a button, link, tab, or c
 | Input in the instruction | Verb |
 |---|---|
 | Mouse, or no device stated | click |
-| Mouse and touch screen | click |
-| Touch screen only | select |
+| Mouse and touchscreen | click |
+| Touchscreen only | select |
 | Checkbox | select or clear |
 | One of several alternatives, such as a list value | choose |
 
@@ -68,6 +68,7 @@ Skip this section for pasted text, because there is no file to update.
 - If a `MSWSG` or `ORG` rule and an `MS` row cover the same issue, cite the first one and report the issue once.
 - If a real issue has no rule, write "General guidance (no rule)" in place of the ID.
 - The rules summarize the guide in this project's own words. Don't present them as quotations from Microsoft.
+- Some rows are marked as general guidance because the Microsoft guide doesn't cover them. When you cite one, write "(general guidance)" after the ID, and don't describe it as Microsoft guidance.
 
 ## Output format
 

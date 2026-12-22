@@ -30,7 +30,7 @@ function touchScopes(lines,setext){
 function touchAt(line,pos,scope){
  const starts=[0];for(const m of line.matchAll(/[.!?]\s+(?=[A-Z*])/g))starts.push(m.index+m[0].length);
  const n=starts.findLastIndex(x=>x<=pos),part=k=>line.slice(starts[k],starts[k+1]),s=part(n);
- // “Click Save, or on a touch screen, select Save” names a device in each clause.
+ // “Click Save, or on a touchscreen, select Save” names a device in each clause.
  let at=starts[n];for(const c of s.split(/(?<=[,;]\s+(?:or|and|but)\s+)/)){if(pos>=at&&pos<at+c.length&&POINTER.test(c)!==TOUCH.test(c))return TOUCH.test(c);at+=c.length}
  if(POINTER.test(s))return false;
  if(TOUCH.test(s))return true;
@@ -45,7 +45,7 @@ function review(input,db,{team=true,provider="All",history=false,protectedTerms=
  function term(n,bad,good,flags='gi'){
   active.add(wid(n));patterns.push([wid(n),new RegExp('(?<![\\p{L}\\p{N}_-])(?:'+bad+')(?![\\p{L}\\p{N}_-])',flags+'u'),good])
  }
- for(let n of [...Array.from({length:29},(_,i)=>42+i),...Array.from({length:34},(_,i)=>130+i),78,79,80,81,82,87,98,103,114,116,117,118,119,120,121,122,124,126,128]){
+ for(let n of [...Array.from({length:29},(_,i)=>42+i),...Array.from({length:35},(_,i)=>130+i),78,79,80,81,82,87,98,103,114,116,117,118,119,120,121,122,124,126,128]){
   const x=db.rules[wid(n)].tests;
   let bad=quote(x.flag);
   if(n===160)bad+='(?!\\s+(?:monitoring|data|reports?|dashboards?|mode|systems?|applications?|processing)\\b)';

@@ -13,24 +13,42 @@ test('click is the default',()=>{
 });
 test('touch only uses select',()=>{
  assert.deepEqual(verbs('On a touch screen, click **Save**.'),['1 click>select']);
+ assert.deepEqual(verbs('On a touchscreen, click **Save**.'),['1 click>select']);
  assert.deepEqual(verbs('On your tablet, tap **Next**.'),['1 tap>select']);
- assert.deepEqual(verbs('On a touch screen, select **Save**.'),[]);
- assert.deepEqual(verbs('On a touch screen:\n\n1. Click **Save**.\n2. Select **Next**.'),['3 Click>Select']);
+ assert.deepEqual(verbs('On a touchscreen, select **Save**.'),[]);
+ assert.deepEqual(verbs('On a touchscreen:\n\n1. Click **Save**.\n2. Select **Next**.'),['3 Click>Select']);
  assert.deepEqual(verbs('## Use the tablet app\n\n1. Click **Save**.\n\n## Use the desktop app\n\n1. Select **Save**.'),['3 Click>Select','7 Select>Click']);
 });
 test('mouse and touch together use click',()=>{
- assert.deepEqual(verbs('On a computer or a touch screen, select **Save**.'),['1 select>click']);
- assert.deepEqual(verbs('On a computer or a touch screen, click **Save**.'),[]);
- assert.deepEqual(verbs('On a computer, click **Save**, or on a touch screen, select **Save**.'),[]);
- assert.deepEqual(verbs('On a computer, click **Save**, or on a touch screen, click **Save**.'),['1 click>select']);
+ assert.deepEqual(verbs('On a computer or a touchscreen, select **Save**.'),['1 select>click']);
+ assert.deepEqual(verbs('On a computer or a touchscreen, click **Save**.'),[]);
+ assert.deepEqual(verbs('On a computer, click **Save**, or on a touchscreen, select **Save**.'),[]);
+ assert.deepEqual(verbs('On a computer, click **Save**, or on a touchscreen, click **Save**.'),['1 click>select']);
 });
 test('exceptions are left alone',()=>{
- for(const s of ['Select the **Backup** checkbox.','On a touch screen, tap and hold the file.','Right-click the file.','On your tablet, open the app. Select **Save**.','The mobile app supports dark mode. To turn it on, select **Settings**.','Select the rows that you want to copy.','Verify your phone number, and then click **Next**.','Tap the keg.','Use `click Save` in the script.'])assert.deepEqual(verbs(s),[],s);
+ for(const s of ['Select the **Backup** checkbox.','On a touchscreen, tap and hold the file.','Right-click the file.','On your tablet, open the app. Select **Save**.','The mobile app supports dark mode. To turn it on, select **Settings**.','Select the rows that you want to copy.','Verify your phone number, and then click **Next**.','Tap the keg.','Use `click Save` in the script.'])assert.deepEqual(verbs(s),[],s);
 });
 test('Microsoft only uses select',()=>{
  assert.deepEqual(verbs('Click **Save**.',{microsoft:true}),['1 Click>Select']);
- assert.deepEqual(verbs('Select **Save**. On a touch screen, tap **Save**.',{microsoft:true}),[]);
+ assert.deepEqual(verbs('Select **Save**. On a touchscreen, tap **Save**.',{microsoft:true}),[]);
  assert(!review({text:'Select **Save**.',format:'Markdown'},{microsoft:true}).findings.some(f=>f.id.startsWith('ORG')));
+});
+test('touchscreen is one word',()=>{
+ const hits=t=>review({text:t,format:'Markdown'}).findings.filter(f=>f.id==='MSWSG-WORD-0164').map(f=>f.before);
+ assert.deepEqual(hits('On a touch screen, select **Save**.'),['touch screen']);
+ assert.deepEqual(hits('On a touchscreen, select **Save**.'),[]);
+ const text=[JSON.stringify(checklist),JSON.stringify(Object.values(rules.rules).filter(r=>r.id!=='MSWSG-WORD-0164')),fs.readFileSync(path.join(skill,'SKILL.md'),'utf8')].join(' ');
+ assert(!/touch screen/i.test(text),'The skill still says "touch screen".');
+});
+test('rows without a guide source are labeled',()=>{
+ const general=checklist.filter(x=>x.source==='general');
+ assert(general.length>=40&&general.every(x=>['general'].includes(x.source)&&!x.mergedInto));
+ assert(checklist.every(x=>x.source===undefined||x.source==='general'));
+ const core=fs.readFileSync(path.join(skill,'references/checklist-core.md'),'utf8');
+ assert.match(core,/- MS-033 \*\(General guidance, not in the Microsoft guide\.\)\*/);
+ assert.doesNotMatch(core,/- MS-001 \*\(General/);
+ assert.match(execFileSync('node',[path.join(skill,'scripts/rules.js'),'MS-033'],{encoding:'utf8'}),/General guidance, not in the Microsoft guide/);
+ assert(!/sign-in \(adjective|"sign-in" \(adjective/.test(JSON.stringify(checklist)),'A row still recommends sign-in as a noun.');
 });
 test('protected names are not flagged',()=>{
  const hits=o=>review({text:'Open the multi-cloud console.',format:'Markdown'},o).findings.filter(f=>f.id==='MSWSG-WORD-0117').length;

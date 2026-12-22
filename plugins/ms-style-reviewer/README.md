@@ -43,12 +43,13 @@ You can also paste a draft into the conversation, or ask about a rule, such as "
 
 ## Choose your conventions
 
-By default, the skill tells readers to "click" a button, or to "select" it when the instruction is only for a touch screen. This house convention differs from Microsoft guidance, and its rule IDs start with `ORG`. To turn off all house conventions, ask for "Microsoft guidance only."
+By default, the skill tells readers to "click" a button, or to "select" it when the instruction is only for a touchscreen. This house convention differs from Microsoft guidance, and its rule IDs start with `ORG`. To turn off all house conventions, ask for "Microsoft guidance only."
 
 To protect product names or keep only some house conventions, [set up your own conventions](https://github.com/TechWriterP/techwriter-skills#set-up-your-own-conventions).
 
 ## Know the limits
 
+- Some checklist items are general writing guidance that the Microsoft guide doesn't cover. The skill labels them as general guidance when it cites them.
 - The scan finds only some patterns. Claude's review covers the rest, and it can miss problems or flag text that is correct.
 - A draft with no findings can still have problems. Review the result before you publish it.
 - The skill has been tested on short sample drafts, and not on long Word files.

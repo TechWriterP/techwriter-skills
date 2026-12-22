@@ -55,7 +55,8 @@
   "id": "MS-009",
   "category": "Voice and tone",
   "topic": "Overall",
-  "rule": "Avoid marketing hype, superlatives, and unsupported claims."
+  "rule": "Avoid marketing hype, superlatives, and unsupported claims.",
+  "source": "general"
  },
  {
   "id": "MS-010",
@@ -99,9 +100,9 @@
   "id": "MS-016",
   "category": "Bias-free communication",
   "topic": "Pronouns",
-  "rule": "Use singular \"they\" when a person's gender is unknown or irrelevant; avoid \"he or she\" and \"s/he\".",
-  "do": "If a customer signs in, they can...",
-  "dont": "If a customer signs in, he or she can..."
+  "rule": "Write around a generic reference to a person: use \"you\", a plural, \"the\" or \"a\", or a role such as \"customer\". If you can't, use \"they\". Never use \"he or she\" or \"s/he\".",
+  "do": "If you have the right permissions, you can reset passwords.",
+  "dont": "If the user has the right permissions, he or she can reset passwords."
  },
  {
   "id": "MS-017",
@@ -121,9 +122,9 @@
   "id": "MS-019",
   "category": "Bias-free communication",
   "topic": "Ability",
-  "rule": "Use people-first or ability-neutral language; don't use disability-based terms as metaphors.",
-  "do": "Stop responding; unusual",
-  "dont": "Crippled, insane, lame, blind spot (as a metaphor)"
+  "rule": "Use people-first language by default, and identity-first language when a person or community prefers it. Never use offensive disability terms, including as metaphors.",
+  "do": "Person who is blind; stops responding",
+  "dont": "Crippled, lame, dumb"
  },
  {
   "id": "MS-020",
@@ -135,9 +136,9 @@
   "id": "MS-021",
   "category": "Bias-free communication",
   "topic": "Ability",
-  "rule": "Avoid \"suffers from\", \"confined to\", \"victim\", \"handicapped\".",
-  "do": "Person who uses a wheelchair",
-  "dont": "Wheelchair-bound"
+  "rule": "Don't use words that imply pity or define a person by a condition, such as \"suffers from\", \"stricken with\", \"victim of\", or \"handicapped\".",
+  "do": "Person with limited mobility; wheelchair user",
+  "dont": "Suffers from multiple sclerosis"
  },
  {
   "id": "MS-022",
@@ -157,7 +158,7 @@
   "id": "MS-024",
   "category": "Bias-free communication",
   "topic": "Race and ethnicity",
-  "rule": "Capitalize racial and ethnic group names such as Black, Asian, Indigenous; avoid using them as nouns for a group unless appropriate."
+  "rule": "Capitalize the names of racial and ethnic groups, such as Asian, Black, Hispanic, and Indigenous Peoples. Lowercase \"white\" and \"multiracial\"."
  },
  {
   "id": "MS-025",
@@ -165,13 +166,15 @@
   "topic": "Age",
   "rule": "Avoid unnecessary references to age; use specific ages/ranges when age matters.",
   "do": "People over 65",
-  "dont": "The elderly, seniors (when imprecise)"
+  "dont": "The elderly, seniors (when imprecise)",
+  "source": "general"
  },
  {
   "id": "MS-026",
   "category": "Bias-free communication",
   "topic": "Sexual orientation",
-  "rule": "Use \"LGBTQ+\" or the terms individuals use; avoid outdated terms."
+  "rule": "Use \"LGBTQ+\" or the terms individuals use; avoid outdated terms.",
+  "source": "general"
  },
  {
   "id": "MS-027",
@@ -217,7 +220,8 @@
   "topic": "Terminology",
   "rule": "Use \"sanity check\" alternatives; avoid words that reference mental health casually.",
   "do": "Confidence check, quick check",
-  "dont": "Sanity check, crazy, psycho"
+  "dont": "Sanity check, crazy, psycho",
+  "source": "general"
  },
  {
   "id": "MS-034",
@@ -225,13 +229,16 @@
   "topic": "Terminology",
   "rule": "Use \"placeholder\" or \"dummy\" alternatives carefully; prefer \"sample\" or \"placeholder\".",
   "do": "Placeholder value",
-  "dont": "Dummy value"
+  "dont": "Dummy value",
+  "source": "general"
  },
  {
   "id": "MS-035",
   "category": "Bias-free communication",
   "topic": "Terminology",
-  "rule": "Use \"turn on/turn off\" instead of \"disable/enable\" when addressing users in UI where it reads more naturally."
+  "rule": "Use \"turn on\" and \"turn off\", not \"enable\" and \"disable\", for features and settings, unless you must match the UI. Use \"on\", \"off\", or \"available\" for their state.",
+  "do": "Turn on the feature.",
+  "dont": "Enable the feature."
  },
  {
   "id": "MS-036",
@@ -243,7 +250,7 @@
   "id": "MS-037",
   "category": "Bias-free communication",
   "topic": "Terminology",
-  "rule": "Use \"stop responding\" rather than \"hang\" or \"crash\" when describing app behavior for customers."
+  "rule": "Use \"stop responding\" for an app or operating system that hangs or crashes, and \"fail\" for a disk or other hardware."
  },
  {
   "id": "MS-038",
@@ -255,7 +262,8 @@
   "id": "MS-039",
   "category": "Accessibility",
   "topic": "Structure",
-  "rule": "Use a single H1 per page/topic."
+  "rule": "Use a single H1 per page/topic.",
+  "source": "general"
  },
  {
   "id": "MS-040",
@@ -273,13 +281,14 @@
   "id": "MS-042",
   "category": "Accessibility",
   "topic": "Structure",
-  "rule": "Don't use tables for layout."
+  "rule": "Don't use tables for layout.",
+  "source": "general"
  },
  {
   "id": "MS-043",
   "category": "Accessibility",
   "topic": "Images",
-  "rule": "Add alt text to every meaningful image, describing content and purpose, not \"image of\"."
+  "rule": "Add concise alt text to every meaningful image. State its purpose, and start with the type of image, such as \"Screenshot of\" or \"Diagram of\". Don't start with \"Image\" and don't use the file name."
  },
  {
   "id": "MS-044",
@@ -323,13 +332,15 @@
   "id": "MS-050",
   "category": "Accessibility",
   "topic": "Links",
-  "rule": "Make link text unique when it goes to different destinations."
+  "rule": "Make link text unique when it goes to different destinations.",
+  "source": "general"
  },
  {
   "id": "MS-051",
   "category": "Accessibility",
   "topic": "Links",
-  "rule": "Indicate when a link opens a file or external site when it isn't obvious."
+  "rule": "Indicate when a link opens a file or external site when it isn't obvious.",
+  "source": "general"
  },
  {
   "id": "MS-052",
@@ -341,7 +352,7 @@
   "id": "MS-053",
   "category": "Accessibility",
   "topic": "Color",
-  "rule": "Ensure sufficient color contrast (at least 4.5:1 for normal text, 3:1 for large text)."
+  "rule": "Use a contrast ratio of at least 4.5:1 between text and background."
  },
  {
   "id": "MS-054",
@@ -367,13 +378,14 @@
   "id": "MS-057",
   "category": "Accessibility",
   "topic": "Media",
-  "rule": "Provide audio description for video where visual information is essential."
+  "rule": "Give every video closed captions and audio descriptions, and give its thumbnail alt text."
  },
  {
   "id": "MS-058",
   "category": "Accessibility",
   "topic": "Media",
-  "rule": "Avoid auto-playing audio/video and flashing content."
+  "rule": "Avoid auto-playing audio/video and flashing content.",
+  "source": "general"
  },
  {
   "id": "MS-059",
@@ -397,9 +409,9 @@
   "id": "MS-062",
   "category": "Accessibility",
   "topic": "Language",
-  "rule": "Use \"click\" for actions performed with a mouse, and when the device is not stated. Use \"select\" when the instruction is only for a touch screen.",
-  "do": "Click **Save**. On a touch screen, select **Save**.",
-  "dont": "Click on **Save**. On a touch screen, click **Save**.",
+  "rule": "Use \"click\" for actions performed with a mouse, and when the device is not stated. Use \"select\" when the instruction is only for a touchscreen.",
+  "do": "Click **Save**. On a touchscreen, select **Save**.",
+  "dont": "Click on **Save**. On a touchscreen, click **Save**.",
   "microsoftOnly": "Use \"select\" instead of \"click\" so that instructions work for every input method."
  },
  {
@@ -424,7 +436,8 @@
   "id": "MS-066",
   "category": "Accessibility",
   "topic": "Formatting",
-  "rule": "Avoid using symbols, ASCII art, or repeated characters for decoration or spacing."
+  "rule": "Avoid using symbols, ASCII art, or repeated characters for decoration or spacing.",
+  "source": "general"
  },
  {
   "id": "MS-067",
@@ -436,13 +449,15 @@
   "id": "MS-068",
   "category": "Accessibility",
   "topic": "Documents",
-  "rule": "Set document title and language; run the built-in accessibility checker before publishing."
+  "rule": "Set document title and language; run the built-in accessibility checker before publishing.",
+  "source": "general"
  },
  {
   "id": "MS-069",
   "category": "Accessibility",
   "topic": "Documents",
-  "rule": "Left-align body text; avoid justified text and very long lines."
+  "rule": "Left-align body text; avoid justified text and very long lines.",
+  "source": "general"
  },
  {
   "id": "MS-070",
@@ -502,7 +517,8 @@
   "topic": "Words",
   "rule": "Avoid phrasal verbs when a single verb works.",
   "do": "Cancel",
-  "dont": "Call off"
+  "dont": "Call off",
+  "source": "general"
  },
  {
   "id": "MS-079",
@@ -522,7 +538,8 @@
   "id": "MS-081",
   "category": "Global communications",
   "topic": "Words",
-  "rule": "Avoid humor, puns, wordplay, and jokes."
+  "rule": "Avoid humor, puns, wordplay, and jokes.",
+  "source": "general"
  },
  {
   "id": "MS-082",
@@ -534,13 +551,15 @@
   "id": "MS-083",
   "category": "Global communications",
   "topic": "Words",
-  "rule": "Avoid unnecessarily using verbs as nouns (nominalizations)."
+  "rule": "Avoid unnecessarily using verbs as nouns (nominalizations).",
+  "source": "general"
  },
  {
   "id": "MS-084",
   "category": "Global communications",
   "topic": "Content",
-  "rule": "Don't hard-code or concatenate strings that combine partial sentences; write complete strings that can be translated."
+  "rule": "Don't hard-code or concatenate strings that combine partial sentences; write complete strings that can be translated.",
+  "source": "general"
  },
  {
   "id": "MS-085",
@@ -552,13 +571,14 @@
   "id": "MS-086",
   "category": "Global communications",
   "topic": "Content",
-  "rule": "Allow for text expansion (up to about 30–40%) in UI layouts."
+  "rule": "Leave room for text to expand when it is localized, especially in UI."
  },
  {
   "id": "MS-087",
   "category": "Global communications",
   "topic": "Content",
-  "rule": "Use placeholders (e.g., {0}) in localizable strings with clear context for translators."
+  "rule": "Use placeholders (e.g., {0}) in localizable strings with clear context for translators.",
+  "source": "general"
  },
  {
   "id": "MS-088",
@@ -590,7 +610,8 @@
   "id": "MS-092",
   "category": "Global communications",
   "topic": "Content",
-  "rule": "Avoid using polite or informal forms that don't exist in other languages; keep tone neutral."
+  "rule": "Avoid using polite or informal forms that don't exist in other languages; keep tone neutral.",
+  "source": "general"
  },
  {
   "id": "MS-093",
@@ -770,7 +791,9 @@
   "id": "MS-120",
   "category": "Capitalization",
   "topic": "Titles",
-  "rule": "Don't capitalize prepositions or conjunctions in headings unless first word."
+  "rule": "In the rare titles that need title-style capitalization, such as book titles, don't capitalize \"a\", \"an\", \"the\", conjunctions, or prepositions of four or fewer letters, unless the word is first or last.",
+  "do": "A Field Guide to the Cloud",
+  "dont": "A Field Guide To The Cloud"
  },
  {
   "id": "MS-121",
@@ -782,13 +805,15 @@
   "id": "MS-122",
   "category": "Capitalization",
   "topic": "Legal",
-  "rule": "Follow legal/regulatory documents' required capitalization when quoting."
+  "rule": "Follow legal/regulatory documents' required capitalization when quoting.",
+  "source": "general"
  },
  {
   "id": "MS-123",
   "category": "Capitalization",
   "topic": "Email",
-  "rule": "Use sentence case for email subject lines."
+  "rule": "Use sentence case for email subject lines.",
+  "source": "general"
  },
  {
   "id": "MS-124",
@@ -796,7 +821,8 @@
   "topic": "Social media",
   "rule": "Follow sentence case for social posts, apart from hashtags (CamelCase for readability).",
   "do": "#DigitalTransformation",
-  "dont": "#digitaltransformation"
+  "dont": "#digitaltransformation",
+  "source": "general"
  },
  {
   "id": "MS-125",
@@ -903,7 +929,7 @@
   "id": "MS-141",
   "category": "Punctuation",
   "topic": "Colons",
-  "rule": "Use a colon in UI field labels only if it matches the UI; don't add colons to headings."
+  "rule": "Don't end UI labels with a colon. When you refer to a UI element by name, leave out a colon that appears in the UI."
  },
  {
   "id": "MS-142",
@@ -948,7 +974,8 @@
   "id": "MS-148",
   "category": "Punctuation",
   "topic": "Hyphens",
-  "rule": "Use hyphens in spelled-out numbers 21–99 and fractions used as adjectives."
+  "rule": "Hyphenate spelled-out compound numbers and fractions.",
+  "do": "twenty-five; one-third"
  },
  {
   "id": "MS-149",
@@ -960,7 +987,9 @@
   "id": "MS-150",
   "category": "Punctuation",
   "topic": "Hyphens",
-  "rule": "Use suspended hyphens for compound modifiers (\"short- and long-term\")."
+  "rule": "Avoid suspended compound modifiers. Spell out each modifier, unless space is limited.",
+  "do": "short-term or long-term storage",
+  "dont": "short- or long-term storage"
  },
  {
   "id": "MS-151",
@@ -984,7 +1013,8 @@
   "id": "MS-154",
   "category": "Punctuation",
   "topic": "Dashes",
-  "rule": "In UI text, avoid dashes when a colon, period, or comma works."
+  "rule": "In UI text, avoid dashes when a colon, period, or comma works.",
+  "source": "general"
  },
  {
   "id": "MS-155",
@@ -1090,7 +1120,8 @@
   "id": "MS-171",
   "category": "Punctuation",
   "topic": "Question marks",
-  "rule": "Don't use \"?\" and \"!\" together (\"?!\")."
+  "rule": "Don't use \"?\" and \"!\" together (\"?!\").",
+  "source": "general"
  },
  {
   "id": "MS-172",
@@ -1116,7 +1147,8 @@
   "id": "MS-175",
   "category": "Punctuation",
   "topic": "Asterisks",
-  "rule": "Avoid asterisks for footnotes in UI; use superscript numbers or a note where possible."
+  "rule": "Avoid asterisks for footnotes in UI; use superscript numbers or a note where possible.",
+  "source": "general"
  },
  {
   "id": "MS-176",
@@ -1128,13 +1160,14 @@
   "id": "MS-177",
   "category": "Punctuation",
   "topic": "Spaces",
-  "rule": "Use a nonbreaking space where a break would harm readability (e.g., 10 GB)."
+  "rule": "Use a nonbreaking space where a break would harm readability (e.g., 10 GB).",
+  "source": "general"
  },
  {
   "id": "MS-178",
   "category": "Punctuation",
   "topic": "Bullets",
-  "rule": "Don't punctuate bullet fragments; use periods only for sentence bullets; be consistent within a list."
+  "rule": "Follow the list punctuation rules in Lists and tables: no period after items of three words or fewer, and a period after every item if any item is a sentence or completes the lead-in."
  },
  {
   "id": "MS-179",
@@ -1196,7 +1229,9 @@
   "id": "MS-187",
   "category": "Grammar and word choice",
   "topic": "Verbs",
-  "rule": "Avoid \"should\" and \"must\" when the reader has a choice; use \"can\" for optional and \"must\" for required."
+  "rule": "For a required action, use the imperative. For an optional one, use \"we recommend\". Use \"should\" only for an action that is recommended but optional, never for probability. Use \"must\" only for a required action.",
+  "do": "Install the update. We recommend that you back up your files first.",
+  "dont": "It is recommended that you should install the update."
  },
  {
   "id": "MS-188",
@@ -1295,19 +1330,23 @@
   "id": "MS-203",
   "category": "Grammar and word choice",
   "topic": "Compounds",
-  "rule": "Spell compound words per the Microsoft A–Z word list (for example, set up/setup, back up/backup, sign in/sign-in)."
+  "rule": "Spell compound words as the Microsoft A–Z word list does, such as \"set up\" as a verb and \"setup\" as a noun, and \"back up\" as a verb and \"backup\" as a noun."
  },
  {
   "id": "MS-204",
   "category": "Grammar and word choice",
   "topic": "Verb forms",
-  "rule": "Don't use nouns as verbs when the meaning is unclear. Keep verb and noun forms distinct (back up/backup, set up/setup, sign in/sign-in)."
+  "rule": "Don't use nouns as verbs or verbs as nouns. Keep verb and noun forms distinct, such as \"back up\" and \"backup\", and \"set up\" and \"setup\".",
+  "do": "Respond to the request.",
+  "dont": "Respond to the ask."
  },
  {
   "id": "MS-205",
   "category": "Grammar and word choice",
   "topic": "Word choice",
-  "rule": "Use \"about\" not \"approximately\"; \"help\" not \"assist\"; \"use\" not \"utilize\"; \"start\" not \"initiate\"; \"buy\" not \"purchase\"."
+  "rule": "Prefer the simple word.",
+  "do": "use; to; buy; start (an app)",
+  "dont": "utilize; in order to; purchase; initiate (an app)"
  },
  {
   "id": "MS-206",
@@ -1331,7 +1370,8 @@
   "id": "MS-209",
   "category": "Grammar and word choice",
   "topic": "Word choice",
-  "rule": "Avoid \"via\" (use \"through\" or \"by using\"). Spell out \"versus\" in text; use \"vs.\" in headings."
+  "rule": "Avoid \"via\" (use \"through\" or \"by using\"). Spell out \"versus\" in text; use \"vs.\" in headings.",
+  "source": "general"
  },
  {
   "id": "MS-210",
@@ -1363,7 +1403,8 @@
   "id": "MS-214",
   "category": "Grammar and word choice",
   "topic": "Word choice",
-  "rule": "Use \"about\" instead of \"regarding/concerning/with respect to\"."
+  "rule": "Use \"about\" instead of \"regarding/concerning/with respect to\".",
+  "source": "general"
  },
  {
   "id": "MS-215",
@@ -1401,13 +1442,15 @@
   "id": "MS-220",
   "category": "Grammar and word choice",
   "topic": "Word choice",
-  "rule": "Don't use \"etc.\" or \"and so on\". Be specific, or use \"such as\" followed by one or two examples."
+  "rule": "Don't use \"etc.\" or \"and so on\". Be specific, or use \"such as\" or \"like\" followed by one or two examples. Use \"etc.\" only when space is very limited."
  },
  {
   "id": "MS-221",
   "category": "Grammar and word choice",
   "topic": "Word choice",
-  "rule": "Avoid \"leverage\", \"synergy\", \"robust\", \"seamless\", \"best-in-class\"."
+  "rule": "Avoid business, marketing, and journalistic jargon.",
+  "do": "Take advantage of",
+  "dont": "Leverage (as a verb)"
  },
  {
   "id": "MS-222",
@@ -1426,7 +1469,9 @@
   "id": "MS-224",
   "category": "Grammar and word choice",
   "topic": "Word choice",
-  "rule": "Use \"sign in\" (verb), \"sign-in\" (adjective/noun); not \"log on\", \"login\" as verb."
+  "rule": "Use \"sign in\" and \"sign out\" as verbs. Don't use \"log in\", \"login\", \"log on\", or \"sign on\" unless the UI does. Avoid \"sign-in\" and \"sign-out\" as nouns or adjectives; use a more precise term.",
+  "do": "Enter your password to sign in.",
+  "dont": "Complete the sign-in."
  },
  {
   "id": "MS-225",
@@ -1440,7 +1485,8 @@
   "id": "MS-226",
   "category": "Grammar and word choice",
   "topic": "Word choice",
-  "rule": "Use \"on\" for devices/services (on your device) and \"in\" for apps/documents."
+  "rule": "Choose \"in\" or \"on\" by the UI element: \"on\" for bars, menus, tabs, pages, the ribbon, and the command line; \"in\" for boxes, lists, dialog boxes, panes, and windows.",
+  "do": "On the ribbon, select **Options**. In the **Name** box, enter a name."
  },
  {
   "id": "MS-227",
@@ -1452,7 +1498,9 @@
   "id": "MS-228",
   "category": "Grammar and word choice",
   "topic": "Word choice",
-  "rule": "Avoid \"utilize\", \"facilitate\", \"commence\", \"terminate\", \"endeavor\", \"ascertain\"."
+  "rule": "Avoid formal or vague verbs.",
+  "do": "use; close",
+  "dont": "utilize; terminate (to mean close)"
  },
  {
   "id": "MS-229",
@@ -1550,7 +1598,8 @@
   "id": "MS-244",
   "category": "Numbers, dates, times, and units",
   "topic": "Numbers",
-  "rule": "Use fractions in words in prose (one-half); use decimals in technical content."
+  "rule": "Express a fraction in words, as a symbol, or as a decimal, whichever suits the content. Don't write a fraction as two numerals with a slash, except in an equation.",
+  "do": "one-third; 0.5"
  },
  {
   "id": "MS-245",
@@ -1580,13 +1629,17 @@
   "id": "MS-249",
   "category": "Numbers, dates, times, and units",
   "topic": "Numbers",
-  "rule": "Use \"U.S. dollar\" notation clearly: $ with currency code when ambiguous (US$, USD)."
+  "rule": "For a specific amount, put the currency code before the number with no space. If the currency is clear, use its symbol. Lowercase currency names but capitalize the country or region.",
+  "do": "CAD250; $250 (when the currency is clear); Canadian dollar",
+  "dont": "250 CAD; Canadian Dollar"
  },
  {
   "id": "MS-250",
   "category": "Numbers, dates, times, and units",
   "topic": "Numbers",
-  "rule": "Use ISO currency codes or symbols consistently; don't combine."
+  "rule": "Use the euro symbol for an amount in euros, not the word \"euros\".",
+  "do": "€75",
+  "dont": "75 euros"
  },
  {
   "id": "MS-251",
@@ -1622,19 +1675,22 @@
   "id": "MS-256",
   "category": "Numbers, dates, times, and units",
   "topic": "Dates",
-  "rule": "Use four-digit years; use \"the 1990s\" without apostrophe."
+  "rule": "Use four-digit years; use \"the 1990s\" without apostrophe.",
+  "source": "general"
  },
  {
   "id": "MS-257",
   "category": "Numbers, dates, times, and units",
   "topic": "Dates",
-  "rule": "Avoid the terms \"quarter\" abbreviations that vary by fiscal calendar; specify fiscal year (FY25)."
+  "rule": "Avoid the terms \"quarter\" abbreviations that vary by fiscal calendar; specify fiscal year (FY25).",
+  "source": "general"
  },
  {
   "id": "MS-258",
   "category": "Numbers, dates, times, and units",
   "topic": "Dates",
-  "rule": "Avoid relative dates (\"last month\", \"recently\") in durable content."
+  "rule": "Avoid relative dates (\"last month\", \"recently\") in durable content.",
+  "source": "general"
  },
  {
   "id": "MS-259",
@@ -1654,7 +1710,7 @@
   "id": "MS-261",
   "category": "Numbers, dates, times, and units",
   "topic": "Times",
-  "rule": "Use 12-hour time with AM or PM. Use 24-hour time only to match the UI, logs, or code, and include the time zone."
+  "rule": "Use numerals with AM or PM for times of day."
  },
  {
   "id": "MS-262",
@@ -1675,7 +1731,8 @@
   "id": "MS-264",
   "category": "Numbers, dates, times, and units",
   "topic": "Times",
-  "rule": "Use a colon in times (9:30) and leading zeros in 24-hour format when required."
+  "rule": "Use a colon in times (9:30) and leading zeros in 24-hour format when required.",
+  "source": "general"
  },
  {
   "id": "MS-265",
@@ -1687,7 +1744,8 @@
   "id": "MS-266",
   "category": "Numbers, dates, times, and units",
   "topic": "Units",
-  "rule": "Use metric units first; give U.S. equivalents in parentheses if the audience needs them."
+  "rule": "Use metric units first; give U.S. equivalents in parentheses if the audience needs them.",
+  "source": "general"
  },
  {
   "id": "MS-267",
@@ -1777,7 +1835,7 @@
   "id": "MS-280",
   "category": "Text formatting",
   "topic": "Bold",
-  "rule": "Use bold for key terms on first use, sparingly."
+  "rule": "Italicize a new term the first time you use it, if you define it right away. Don't use bold for emphasis."
  },
  {
   "id": "MS-281",
@@ -1819,7 +1877,7 @@
   "id": "MS-287",
   "category": "Text formatting",
   "topic": "Code",
-  "rule": "Use code font for code elements, file names, folder paths, URLs to be typed, commands, parameters, values, and user input."
+  "rule": "Use code style for commands, command-line options, parameters, markup tags, and anything in code syntax. Format file and folder names in bold when the reader selects or enters them, and URLs in lowercase."
  },
  {
   "id": "MS-288",
@@ -1944,7 +2002,8 @@
   "id": "MS-307",
   "category": "Text formatting",
   "topic": "Superscript",
-  "rule": "Avoid superscript for ordinals and for footnotes where alternatives exist."
+  "rule": "Avoid superscript for ordinals and for footnotes where alternatives exist.",
+  "source": "general"
  },
  {
   "id": "MS-308",
@@ -1969,7 +2028,7 @@
   "id": "MS-311",
   "category": "UI text and procedures",
   "topic": "Verbs",
-  "rule": "Use \"click\" for an ordinary button, link, tab, menu item, or command. Use \"select\" for the same action when the instruction is only for a touch screen.",
+  "rule": "Use \"click\" for an ordinary button, link, tab, menu item, or command. Use \"select\" for the same action when the instruction is only for a touchscreen.",
   "do": "Click **Next**. On the tablet, select **Next**.",
   "microsoftOnly": "Use \"select\" to choose an item, option, or button by any method."
  },
@@ -1978,16 +2037,16 @@
   "category": "UI text and procedures",
   "topic": "Verbs",
   "rule": "Use \"click\" when the content covers both mouse and touch input. Never use \"click on\".",
-  "do": "On a computer or a touch screen, click **Save**.",
+  "do": "On a computer or a touchscreen, click **Save**.",
   "microsoftOnly": "Use \"click\" only when you describe a mouse action. Never use \"click on\"."
  },
  {
   "id": "MS-313",
   "category": "UI text and procedures",
   "topic": "Verbs",
-  "rule": "On a touch screen, use \"select\" instead of \"tap\". Keep the names of other gestures: swipe, pinch, stretch, drag.",
-  "do": "On a touch screen, select **Save**.",
-  "dont": "On a touch screen, tap **Save**.",
+  "rule": "On a touchscreen, use \"select\" instead of \"tap\". Keep the names of other gestures: swipe, pinch, stretch, drag.",
+  "do": "On a touchscreen, select **Save**.",
+  "dont": "On a touchscreen, tap **Save**.",
   "microsoftOnly": "Use \"tap\" only in content specific to touch or pen input. Use \"select\" everywhere else."
  },
  {
@@ -2072,7 +2131,7 @@
   "id": "MS-327",
   "category": "UI text and procedures",
   "topic": "Verbs",
-  "rule": "Use \"find\" not \"search for\" when instructing; \"search\" for the action."
+  "rule": "Use \"find\" or \"search\" for searching an app, a site, or the web. Use \"browse\" only for looking through sites or files without searching."
  },
  {
   "id": "MS-328",
@@ -2152,7 +2211,7 @@
   "id": "MS-340",
   "category": "UI text and procedures",
   "topic": "UI terms",
-  "rule": "Use \"touchscreen\", \"touchpad\", \"trackpad\" consistently."
+  "rule": "Write \"touchscreen\", \"touchpad\", and \"trackpad\" as one word. Mention a touchscreen only when the instruction depends on it."
  },
  {
   "id": "MS-341",
@@ -2164,7 +2223,7 @@
   "id": "MS-342",
   "category": "UI text and procedures",
   "topic": "UI terms",
-  "rule": "Use \"select and hold\" for a touch screen. Use \"press and hold\" only for a physical button."
+  "rule": "Use \"select and hold\" for pressing and holding a UI element. When the instruction isn't specific to touch, you can add \"(or right-click)\". Use \"press and hold\" only for a physical button."
  },
  {
   "id": "MS-343",
@@ -2188,7 +2247,8 @@
   "id": "MS-346",
   "category": "UI text and procedures",
   "topic": "Procedures",
-  "rule": "Put conditions before instructions: \"If you want to X, do Y.\""
+  "rule": "Put conditions before instructions: \"If you want to X, do Y.\"",
+  "source": "general"
  },
  {
   "id": "MS-347",
@@ -2243,13 +2303,15 @@
   "id": "MS-355",
   "category": "UI text and procedures",
   "topic": "Procedures",
-  "rule": "Include prerequisites before the steps."
+  "rule": "Include prerequisites before the steps.",
+  "source": "general"
  },
  {
   "id": "MS-356",
   "category": "UI text and procedures",
   "topic": "Procedures",
-  "rule": "Use \"optional\" prefix in step to mark optional steps (Optional: ...)."
+  "rule": "Use \"optional\" prefix in step to mark optional steps (Optional: ...).",
+  "source": "general"
  },
  {
   "id": "MS-357",
@@ -2328,7 +2390,7 @@
   "id": "MS-369",
   "category": "Lists and tables",
   "topic": "Lists",
-  "rule": "Introduce every list with a lead-in sentence or phrase."
+  "rule": "Make the purpose of every list clear with a heading, a complete sentence, or a fragment that ends with a colon."
  },
  {
   "id": "MS-370",
@@ -2352,13 +2414,13 @@
   "id": "MS-373",
   "category": "Lists and tables",
   "topic": "Lists",
-  "rule": "Use periods for list items that are complete sentences; no periods for fragments."
+  "rule": "End list items with a period only if they are complete sentences or complete the lead-in. Don't use periods if every item has three words or fewer, or if the items are UI labels or strings."
  },
  {
   "id": "MS-374",
   "category": "Lists and tables",
   "topic": "Lists",
-  "rule": "Don't mix sentences and fragments in the same list."
+  "rule": "If any item in a list is a complete sentence, end every item with a period."
  },
  {
   "id": "MS-375",
@@ -2382,7 +2444,8 @@
   "id": "MS-378",
   "category": "Lists and tables",
   "topic": "Lists",
-  "rule": "Use alphabetical order for lists with no logical order (e.g., reference lists) unless another order makes sense."
+  "rule": "Use alphabetical order for lists with no logical order (e.g., reference lists) unless another order makes sense.",
+  "source": "general"
  },
  {
   "id": "MS-379",
@@ -2437,7 +2500,8 @@
   "id": "MS-387",
   "category": "Lists and tables",
   "topic": "Tables",
-  "rule": "Align text left; numbers right (or by decimal); keep alignment consistent."
+  "rule": "Align text left; numbers right (or by decimal); keep alignment consistent.",
+  "source": "general"
  },
  {
   "id": "MS-388",
@@ -2461,7 +2525,8 @@
   "id": "MS-391",
   "category": "Lists and tables",
   "topic": "Tables",
-  "rule": "Avoid merged or split cells and nested tables (accessibility)."
+  "rule": "Avoid merged or split cells and nested tables (accessibility).",
+  "source": "general"
  },
  {
   "id": "MS-392",
@@ -2503,13 +2568,14 @@
   "id": "MS-398",
   "category": "Headings and titles",
   "topic": "Headings",
-  "rule": "Use \"How to\" headings sparingly; prefer imperative."
+  "rule": "Use \"How to\" headings sparingly; prefer imperative.",
+  "source": "general"
  },
  {
   "id": "MS-399",
   "category": "Headings and titles",
   "topic": "Headings",
-  "rule": "Keep headings short (about 60 characters or fewer for titles)."
+  "rule": "Keep headings short, ideally one line, and put the most important words first."
  },
  {
   "id": "MS-400",
@@ -2533,19 +2599,21 @@
   "id": "MS-403",
   "category": "Headings and titles",
   "topic": "Headings",
-  "rule": "Don't repeat the same heading text in a page."
+  "rule": "Don't repeat the same heading text in a page.",
+  "source": "general"
  },
  {
   "id": "MS-404",
   "category": "Headings and titles",
   "topic": "Headings",
-  "rule": "Don't use gerunds for task headings in most cases; use imperative."
+  "rule": "Don't use gerunds for task headings in most cases; use imperative.",
+  "source": "general"
  },
  {
   "id": "MS-405",
   "category": "Headings and titles",
   "topic": "Headings",
-  "rule": "Avoid questions as headings except in FAQs."
+  "rule": "Use a question as a heading only when it is needed for meaning, as in an FAQ."
  },
  {
   "id": "MS-406",
@@ -2618,19 +2686,22 @@
   "id": "MS-417",
   "category": "Links, images, and media",
   "topic": "Links",
-  "rule": "Don't include end punctuation inside the link text unless part of the title."
+  "rule": "Don't include end punctuation inside the link text unless part of the title.",
+  "source": "general"
  },
  {
   "id": "MS-418",
   "category": "Links, images, and media",
   "topic": "Links",
-  "rule": "Put link text in the sentence naturally; avoid \"see\" before links when unneeded."
+  "rule": "Put link text in the sentence naturally; avoid \"see\" before links when unneeded.",
+  "source": "general"
  },
  {
   "id": "MS-419",
   "category": "Links, images, and media",
   "topic": "Links",
-  "rule": "Use relative links for internal content; absolute for external."
+  "rule": "Use relative links for internal content; absolute for external.",
+  "source": "general"
  },
  {
   "id": "MS-420",
@@ -2642,19 +2713,21 @@
   "id": "MS-421",
   "category": "Links, images, and media",
   "topic": "Links",
-  "rule": "Format URLs in code font when shown as text; avoid trailing punctuation confusion."
+  "rule": "Write URLs in lowercase and leave out \"https://\". If a period could look like part of the URL, rewrite the sentence."
  },
  {
   "id": "MS-422",
   "category": "Links, images, and media",
   "topic": "Links",
-  "rule": "Don't hard-code locale in Microsoft URLs (avoid /en-us/) so they redirect correctly."
+  "rule": "Don't hard-code locale in Microsoft URLs (avoid /en-us/) so they redirect correctly.",
+  "source": "general"
  },
  {
   "id": "MS-423",
   "category": "Links, images, and media",
   "topic": "Links",
-  "rule": "Use \"For more information, see [link].\" pattern consistently."
+  "rule": "Use \"For more information, see [link].\" pattern consistently.",
+  "source": "general"
  },
  {
   "id": "MS-424",
