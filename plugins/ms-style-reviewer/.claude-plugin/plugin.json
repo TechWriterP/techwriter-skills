@@ -3,6 +3,8 @@
   "version": "0.3.0",
   "description": "Review and rewrite draft documentation against Microsoft Writing Style Guide principles. Independent project, not affiliated with Microsoft.",
   "author": { "name": "TechWriterP", "url": "https://github.com/TechWriterP" },
+  "homepage": "https://github.com/TechWriterP/techwriter-skills/tree/main/plugins/ms-style-reviewer",
+  "repository": "https://github.com/TechWriterP/techwriter-skills",
   "license": "MIT",
   "keywords": ["technical-writing", "documentation", "style-guide", "editing"]
 }

@@ -2,7 +2,7 @@
 
 Review a documentation draft against Microsoft Writing Style Guide principles, and get a rewrite that you approve before it goes into your file.
 
-> **Early release:** Not every checklist item has been checked against the published guide, so some rules might be wrong. To report a problem, [open an issue](https://github.com/TechWriterP/techwriter-skills/issues).
+> **Early release:** Not every checklist item has been checked against the published guide, so some rules might be wrong. To report a problem, [open an issue](https://github.com/TechWriterP/techwriter-skills/issues). See the [changelog](CHANGELOG.md) for what changed in each version.
 
 ## What you get
 
@@ -16,7 +16,7 @@ Each review returns the following results in the conversation:
 
 In Claude Code, enter these commands one at a time:
 
-```
+```text
 /plugin marketplace add TechWriterP/techwriter-skills
 /plugin install ms-style-reviewer@techwriter-skills
 ```
@@ -32,20 +32,51 @@ The scripted checks need [Node.js](https://nodejs.org/) 18 or later. Without it,
 
 After you approve, the skill replaces the text in your file. It doesn't create a new file next to yours.
 
-You can also paste a draft into the conversation, or ask about a rule, such as "What does Microsoft style say about 'checkbox'?"
+You can also paste a draft into the conversation, or ask about a rule. For example:
+
+- Review this draft against Microsoft style.
+- Review `install-guide.md`. Follow Microsoft guidance only.
+- What does Microsoft style say about "checkbox"?
 
 ### Supported files
 
 | File | What happens after you approve |
-|---|---|
+| --- | --- |
 | Markdown, MDX, or text | The skill updates the file. |
 | Word (.docx) | The file doesn't change. Copy the rewrite, which is in Markdown and doesn't keep the Word formatting. |
 
+### How a review works
+
+1. A script scans the draft for patterns, such as "click on", "multi-cloud", and headings in title case.
+2. Claude reviews the draft against a 551-item checklist and rewrites it.
+3. A script checks that the rewrite kept your code, links, placeholders, and numbers, and that every cited rule exists.
+4. Claude shows you the result. If you approve it, Claude replaces the text in your file.
+
 ## Choose your conventions
 
-By default, the skill tells readers to "click" a button, or to "select" it when the instruction is only for a touchscreen. This house convention differs from Microsoft guidance, and its rule IDs start with `ORG`. To turn off all house conventions, ask for "Microsoft guidance only."
+By default, the skill follows a house convention for the verb in an instruction that differs from Microsoft guidance. Its rule IDs start with `ORG`.
 
-To protect product names or keep only some house conventions, [set up your own conventions](https://github.com/TechWriterP/techwriter-skills#set-up-your-own-conventions).
+| Input | Default | Microsoft only |
+| --- | --- | --- |
+| Mouse, no device stated, or both mouse and touch | Click **Save** | Select **Save** |
+| Touchscreen only | Select **Save** | Select **Save** |
+
+To turn off all house conventions, ask for "Microsoft guidance only."
+
+### Set up your own conventions
+
+To keep only some house conventions, or to protect product names, save a JSON file like this one, and tell Claude to use it as the profile:
+
+```json
+{
+  "version": 1,
+  "name": "Product documentation",
+  "enabledRules": ["ORG-001", "ORG-002", "ORG-003"],
+  "protectedTerms": ["Migration Plan", "Execute Migration"]
+}
+```
+
+`enabledRules` lists the house conventions to keep. `protectedTerms` lists names that must not change.
 
 ## Know the limits
 
